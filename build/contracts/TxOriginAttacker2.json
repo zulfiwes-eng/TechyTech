@@ -1,0 +1,748 @@
+{
+  "contractName": "TxOriginAttacker2",
+  "abi": [
+    {
+      "inputs": [],
+      "payable": false,
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "fallback"
+    },
+    {
+      "constant": true,
+      "inputs": [],
+      "name": "count",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "constant": true,
+      "inputs": [],
+      "name": "getOwner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "payable": false,
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.16+commit.9c3226ce\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"payable\":false,\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"fallback\"},{\"constant\":true,\"inputs\":[],\"name\":\"count\",\"outputs\":[{\"internalType\":\"uint256\",\"name\":\"\",\"type\":\"uint256\"}],\"payable\":false,\"stateMutability\":\"view\",\"type\":\"function\"},{\"constant\":true,\"inputs\":[],\"name\":\"getOwner\",\"outputs\":[{\"internalType\":\"address\",\"name\":\"\",\"type\":\"address\"}],\"payable\":false,\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/TxOriginAttacker2.sol\":\"TxOriginAttacker2\"},\"evmVersion\":\"istanbul\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/TxOriginAttacker2.sol\":{\"keccak256\":\"0x79b7757e9b24a67d8046011b7cfb9e6e4b29f73e77808c7fc8529ce94d0978f1\",\"urls\":[\"bzz-raw://5d9565415ad124171a3f6ef08192889476b043edcf2bc57cb2f1a4045da0e38c\",\"dweb:/ipfs/QmWG63doquhP57G532mf41sXVDPp2K9gvTNFBSKzsUn5VB\"]}},\"version\":1}",
+  "bytecode": "0x608060405234801561001057600080fd5b5033600160006101000a81548173ffffffffffffffffffffffffffffffffffffffff021916908373ffffffffffffffffffffffffffffffffffffffff160217905550610109806100616000396000f3fe60806040526004361060265760003560e01c806306661abd146028578063893d20e8146050575b005b348015603357600080fd5b50603a60a4565b6040518082815260200191505060405180910390f35b348015605b57600080fd5b50606260aa565b604051808273ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200191505060405180910390f35b60005481565b6000600160009054906101000a900473ffffffffffffffffffffffffffffffffffffffff1690509056fea265627a7a723158203cc4e56052e37168cc2e0e9bf0bb5d045e612ef25ba8ad9337ad1f2cac2e812964736f6c63430005100032",
+  "deployedBytecode": "0x60806040526004361060265760003560e01c806306661abd146028578063893d20e8146050575b005b348015603357600080fd5b50603a60a4565b6040518082815260200191505060405180910390f35b348015605b57600080fd5b50606260aa565b604051808273ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff16815260200191505060405180910390f35b60005481565b6000600160009054906101000a900473ffffffffffffffffffffffffffffffffffffffff1690509056fea265627a7a723158203cc4e56052e37168cc2e0e9bf0bb5d045e612ef25ba8ad9337ad1f2cac2e812964736f6c63430005100032",
+  "sourceMap": "26:237:31:-;;;99:45;8:9:-1;5:2;;;30:1;27;20:12;5:2;99:45:31;132:10;124:5;;:18;;;;;;;;;;;;;;;;;;26:237;;;;;;",
+  "deployedSourceMap": "26:237:31:-;;;;;;;;;;;;;;;;;;;;;;;;58:18;;8:9:-1;5:2;;;30:1;27;20:12;5:2;58:18:31;;;:::i;:::-;;;;;;;;;;;;;;;;;;;148:67;;8:9:-1;5:2;;;30:1;27;20:12;5:2;148:67:31;;;:::i;:::-;;;;;;;;;;;;;;;;;;;;;;;58:18;;;;:::o;148:67::-;189:7;208:5;;;;;;;;;;;201:12;;148:67;:::o",
+  "source": "pragma solidity ^0.5.16;\n\ncontract TxOriginAttacker2 {\n   uint public  count;\n   address owner;\n   constructor () public {  owner = msg.sender;}\n   function getOwner() public view returns (address) {  return owner;}\n   function() external payable  { \n     \n   }\n}\n\n\n",
+  "sourcePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/TxOriginAttacker2.sol",
+  "ast": {
+    "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/TxOriginAttacker2.sol",
+    "exportedSymbols": {
+      "TxOriginAttacker2": [
+        1020
+      ]
+    },
+    "id": 1021,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 994,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".16"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "0:24:31"
+      },
+      {
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 1020,
+        "linearizedBaseContracts": [
+          1020
+        ],
+        "name": "TxOriginAttacker2",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "constant": false,
+            "id": 996,
+            "name": "count",
+            "nodeType": "VariableDeclaration",
+            "scope": 1020,
+            "src": "58:18:31",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_uint256",
+              "typeString": "uint256"
+            },
+            "typeName": {
+              "id": 995,
+              "name": "uint",
+              "nodeType": "ElementaryTypeName",
+              "src": "58:4:31",
+              "typeDescriptions": {
+                "typeIdentifier": "t_uint256",
+                "typeString": "uint256"
+              }
+            },
+            "value": null,
+            "visibility": "public"
+          },
+          {
+            "constant": false,
+            "id": 998,
+            "name": "owner",
+            "nodeType": "VariableDeclaration",
+            "scope": 1020,
+            "src": "81:13:31",
+            "stateVariable": true,
+            "storageLocation": "default",
+            "typeDescriptions": {
+              "typeIdentifier": "t_address",
+              "typeString": "address"
+            },
+            "typeName": {
+              "id": 997,
+              "name": "address",
+              "nodeType": "ElementaryTypeName",
+              "src": "81:7:31",
+              "stateMutability": "nonpayable",
+              "typeDescriptions": {
+                "typeIdentifier": "t_address",
+                "typeString": "address"
+              }
+            },
+            "value": null,
+            "visibility": "internal"
+          },
+          {
+            "body": {
+              "id": 1006,
+              "nodeType": "Block",
+              "src": "121:23:31",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 1004,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "lValueRequested": false,
+                    "leftHandSide": {
+                      "argumentTypes": null,
+                      "id": 1001,
+                      "name": "owner",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 998,
+                      "src": "124:5:31",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_address",
+                        "typeString": "address"
+                      }
+                    },
+                    "nodeType": "Assignment",
+                    "operator": "=",
+                    "rightHandSide": {
+                      "argumentTypes": null,
+                      "expression": {
+                        "argumentTypes": null,
+                        "id": 1002,
+                        "name": "msg",
+                        "nodeType": "Identifier",
+                        "overloadedDeclarations": [],
+                        "referencedDeclaration": 1167,
+                        "src": "132:3:31",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_magic_message",
+                          "typeString": "msg"
+                        }
+                      },
+                      "id": 1003,
+                      "isConstant": false,
+                      "isLValue": false,
+                      "isPure": false,
+                      "lValueRequested": false,
+                      "memberName": "sender",
+                      "nodeType": "MemberAccess",
+                      "referencedDeclaration": null,
+                      "src": "132:10:31",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_address_payable",
+                        "typeString": "address payable"
+                      }
+                    },
+                    "src": "124:18:31",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "id": 1005,
+                  "nodeType": "ExpressionStatement",
+                  "src": "124:18:31"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 1007,
+            "implemented": true,
+            "kind": "constructor",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 999,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "111:2:31"
+            },
+            "returnParameters": {
+              "id": 1000,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "121:0:31"
+            },
+            "scope": 1020,
+            "src": "99:45:31",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 1014,
+              "nodeType": "Block",
+              "src": "198:17:31",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "id": 1012,
+                    "name": "owner",
+                    "nodeType": "Identifier",
+                    "overloadedDeclarations": [],
+                    "referencedDeclaration": 998,
+                    "src": "208:5:31",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "functionReturnParameters": 1011,
+                  "id": 1013,
+                  "nodeType": "Return",
+                  "src": "201:12:31"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 1015,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "getOwner",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 1008,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "165:2:31"
+            },
+            "returnParameters": {
+              "id": 1011,
+              "nodeType": "ParameterList",
+              "parameters": [
+                {
+                  "constant": false,
+                  "id": 1010,
+                  "name": "",
+                  "nodeType": "VariableDeclaration",
+                  "scope": 1015,
+                  "src": "189:7:31",
+                  "stateVariable": false,
+                  "storageLocation": "default",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_address",
+                    "typeString": "address"
+                  },
+                  "typeName": {
+                    "id": 1009,
+                    "name": "address",
+                    "nodeType": "ElementaryTypeName",
+                    "src": "189:7:31",
+                    "stateMutability": "nonpayable",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_address",
+                      "typeString": "address"
+                    }
+                  },
+                  "value": null,
+                  "visibility": "internal"
+                }
+              ],
+              "src": "188:9:31"
+            },
+            "scope": 1020,
+            "src": "148:67:31",
+            "stateMutability": "view",
+            "superFunction": null,
+            "visibility": "public"
+          },
+          {
+            "body": {
+              "id": 1018,
+              "nodeType": "Block",
+              "src": "248:13:31",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 1019,
+            "implemented": true,
+            "kind": "fallback",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 1016,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "227:2:31"
+            },
+            "returnParameters": {
+              "id": 1017,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "248:0:31"
+            },
+            "scope": 1020,
+            "src": "219:42:31",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "external"
+          }
+        ],
+        "scope": 1021,
+        "src": "26:237:31"
+      }
+    ],
+    "src": "0:266:31"
+  },
+  "legacyAST": {
+    "attributes": {
+      "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/TxOriginAttacker2.sol",
+      "exportedSymbols": {
+        "TxOriginAttacker2": [
+          1020
+        ]
+      }
+    },
+    "children": [
+      {
+        "attributes": {
+          "literals": [
+            "solidity",
+            "^",
+            "0.5",
+            ".16"
+          ]
+        },
+        "id": 994,
+        "name": "PragmaDirective",
+        "src": "0:24:31"
+      },
+      {
+        "attributes": {
+          "baseContracts": [
+            null
+          ],
+          "contractDependencies": [
+            null
+          ],
+          "contractKind": "contract",
+          "documentation": null,
+          "fullyImplemented": true,
+          "linearizedBaseContracts": [
+            1020
+          ],
+          "name": "TxOriginAttacker2",
+          "scope": 1021
+        },
+        "children": [
+          {
+            "attributes": {
+              "constant": false,
+              "name": "count",
+              "scope": 1020,
+              "stateVariable": true,
+              "storageLocation": "default",
+              "type": "uint256",
+              "value": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "name": "uint",
+                  "type": "uint256"
+                },
+                "id": 995,
+                "name": "ElementaryTypeName",
+                "src": "58:4:31"
+              }
+            ],
+            "id": 996,
+            "name": "VariableDeclaration",
+            "src": "58:18:31"
+          },
+          {
+            "attributes": {
+              "constant": false,
+              "name": "owner",
+              "scope": 1020,
+              "stateVariable": true,
+              "storageLocation": "default",
+              "type": "address",
+              "value": null,
+              "visibility": "internal"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "name": "address",
+                  "stateMutability": "nonpayable",
+                  "type": "address"
+                },
+                "id": 997,
+                "name": "ElementaryTypeName",
+                "src": "81:7:31"
+              }
+            ],
+            "id": 998,
+            "name": "VariableDeclaration",
+            "src": "81:13:31"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": true,
+              "kind": "constructor",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 1020,
+              "stateMutability": "nonpayable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 999,
+                "name": "ParameterList",
+                "src": "111:2:31"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1000,
+                "name": "ParameterList",
+                "src": "121:0:31"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "lValueRequested": false,
+                          "operator": "=",
+                          "type": "address"
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 998,
+                              "type": "address",
+                              "value": "owner"
+                            },
+                            "id": 1001,
+                            "name": "Identifier",
+                            "src": "124:5:31"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": false,
+                              "lValueRequested": false,
+                              "member_name": "sender",
+                              "referencedDeclaration": null,
+                              "type": "address payable"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 1167,
+                                  "type": "msg",
+                                  "value": "msg"
+                                },
+                                "id": 1002,
+                                "name": "Identifier",
+                                "src": "132:3:31"
+                              }
+                            ],
+                            "id": 1003,
+                            "name": "MemberAccess",
+                            "src": "132:10:31"
+                          }
+                        ],
+                        "id": 1004,
+                        "name": "Assignment",
+                        "src": "124:18:31"
+                      }
+                    ],
+                    "id": 1005,
+                    "name": "ExpressionStatement",
+                    "src": "124:18:31"
+                  }
+                ],
+                "id": 1006,
+                "name": "Block",
+                "src": "121:23:31"
+              }
+            ],
+            "id": 1007,
+            "name": "FunctionDefinition",
+            "src": "99:45:31"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "getOwner",
+              "scope": 1020,
+              "stateMutability": "view",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1008,
+                "name": "ParameterList",
+                "src": "165:2:31"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 1015,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "address",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "address",
+                          "stateMutability": "nonpayable",
+                          "type": "address"
+                        },
+                        "id": 1009,
+                        "name": "ElementaryTypeName",
+                        "src": "189:7:31"
+                      }
+                    ],
+                    "id": 1010,
+                    "name": "VariableDeclaration",
+                    "src": "189:7:31"
+                  }
+                ],
+                "id": 1011,
+                "name": "ParameterList",
+                "src": "188:9:31"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "functionReturnParameters": 1011
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "overloadedDeclarations": [
+                            null
+                          ],
+                          "referencedDeclaration": 998,
+                          "type": "address",
+                          "value": "owner"
+                        },
+                        "id": 1012,
+                        "name": "Identifier",
+                        "src": "208:5:31"
+                      }
+                    ],
+                    "id": 1013,
+                    "name": "Return",
+                    "src": "201:12:31"
+                  }
+                ],
+                "id": 1014,
+                "name": "Block",
+                "src": "198:17:31"
+              }
+            ],
+            "id": 1015,
+            "name": "FunctionDefinition",
+            "src": "148:67:31"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "fallback",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 1020,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "external"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1016,
+                "name": "ParameterList",
+                "src": "227:2:31"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1017,
+                "name": "ParameterList",
+                "src": "248:0:31"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1018,
+                "name": "Block",
+                "src": "248:13:31"
+              }
+            ],
+            "id": 1019,
+            "name": "FunctionDefinition",
+            "src": "219:42:31"
+          }
+        ],
+        "id": 1020,
+        "name": "ContractDefinition",
+        "src": "26:237:31"
+      }
+    ],
+    "id": 1021,
+    "name": "SourceUnit",
+    "src": "0:266:31"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.16+commit.9c3226ce.Emscripten.clang"
+  },
+  "networks": {
+    "5777": {
+      "events": {},
+      "links": {},
+      "address": "0x1266c5662de513B2CE6D6D105aD3D67e5b5d3a59",
+      "transactionHash": "0x7190a54bfc39e550417055f73d4a01eaaa904c3f16bcc4f1f268544e7568dce5"
+    }
+  },
+  "schemaVersion": "3.3.4",
+  "updatedAt": "2023-02-07T05:48:47.726Z",
+  "networkType": "ethereum",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}

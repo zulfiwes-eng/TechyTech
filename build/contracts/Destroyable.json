@@ -1,0 +1,469 @@
+{
+  "contractName": "Destroyable",
+  "abi": [
+    {
+      "constant": false,
+      "inputs": [],
+      "name": "Destroy",
+      "outputs": [],
+      "payable": false,
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.16+commit.9c3226ce\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"constant\":false,\"inputs\":[],\"name\":\"Destroy\",\"outputs\":[],\"payable\":false,\"stateMutability\":\"nonpayable\",\"type\":\"function\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/Destroyable.sol\":\"Destroyable\"},\"evmVersion\":\"istanbul\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/Destroyable.sol\":{\"keccak256\":\"0xe364999aea1f2f1fb8257b87172024e550c9f9484d9062e151a5ca0d562f3ca9\",\"urls\":[\"bzz-raw://6444f0257295c417af045cb81cc3a4014b3393f331d890328906b51fe66e9068\",\"dweb:/ipfs/QmXQwMPr2T7eydse6hVhuXDQrTa4CXSVzTeShJGq3NcZuy\"]},\"/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/ownable.sol\":{\"keccak256\":\"0x355a8baea7991528a532748d1ea666ca482772e84a5cea14334b456ba085d8c8\",\"urls\":[\"bzz-raw://33eb7d94b1edfb5b02385f5ae844494871515515620ecce7304fb99fbf9821ec\",\"dweb:/ipfs/QmRbPA91ymFLuXoiTWumz6b2DUy9mRBCgfUHWChUueXWEw\"]}},\"version\":1}",
+  "bytecode": "0x6080604052336000806101000a81548173ffffffffffffffffffffffffffffffffffffffff021916908373ffffffffffffffffffffffffffffffffffffffff16021790555060db806100526000396000f3fe6080604052348015600f57600080fd5b506004361060285760003560e01c8063f58fef8e14602d575b600080fd5b60336035565b005b6000809054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff163373ffffffffffffffffffffffffffffffffffffffff1614608d57600080fd5b3373ffffffffffffffffffffffffffffffffffffffff16fffea265627a7a723158203b33c4f565ffda02d822d51685f21e9ed1020db022bef5820762335d2450543b64736f6c63430005100032",
+  "deployedBytecode": "0x6080604052348015600f57600080fd5b506004361060285760003560e01c8063f58fef8e14602d575b600080fd5b60336035565b005b6000809054906101000a900473ffffffffffffffffffffffffffffffffffffffff1673ffffffffffffffffffffffffffffffffffffffff163373ffffffffffffffffffffffffffffffffffffffff1614608d57600080fd5b3373ffffffffffffffffffffffffffffffffffffffff16fffea265627a7a723158203b33c4f565ffda02d822d51685f21e9ed1020db022bef5820762335d2450543b64736f6c63430005100032",
+  "sourceMap": "80:113:1:-;;;203:10:7;197:5;;:16;;;;;;;;;;;;;;;;;;80:113:1;;;;;;",
+  "deployedSourceMap": "80:113:1:-;;;;8:9:-1;5:2;;;30:1;27;20:12;5:2;80:113:1;;;;;;;;;;;;;;;;;;;117:74;;;:::i;:::-;;;144:5:7;;;;;;;;;;;132:17;;:10;:17;;;124:26;;;;;;174:10:1;161:24;;",
+  "source": "// SPDX-License-Identifier: MIT\npragma solidity 0.5.16;\nimport './ownable.sol';\ncontract Destroyable is ownable {\n   function Destroy() public onlyOwner {\n      selfdestruct(msg.sender);\n   }\n}\n",
+  "sourcePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/Destroyable.sol",
+  "ast": {
+    "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/Destroyable.sol",
+    "exportedSymbols": {
+      "Destroyable": [
+        17
+      ]
+    },
+    "id": 18,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 2,
+        "literals": [
+          "solidity",
+          "0.5",
+          ".16"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "32:23:1"
+      },
+      {
+        "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/ownable.sol",
+        "file": "./ownable.sol",
+        "id": 3,
+        "nodeType": "ImportDirective",
+        "scope": 18,
+        "sourceUnit": 229,
+        "src": "56:23:1",
+        "symbolAliases": [],
+        "unitAlias": ""
+      },
+      {
+        "baseContracts": [
+          {
+            "arguments": null,
+            "baseName": {
+              "contractScope": null,
+              "id": 4,
+              "name": "ownable",
+              "nodeType": "UserDefinedTypeName",
+              "referencedDeclaration": 228,
+              "src": "104:7:1",
+              "typeDescriptions": {
+                "typeIdentifier": "t_contract$_ownable_$228",
+                "typeString": "contract ownable"
+              }
+            },
+            "id": 5,
+            "nodeType": "InheritanceSpecifier",
+            "src": "104:7:1"
+          }
+        ],
+        "contractDependencies": [
+          228
+        ],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 17,
+        "linearizedBaseContracts": [
+          17,
+          228
+        ],
+        "name": "Destroyable",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": {
+              "id": 15,
+              "nodeType": "Block",
+              "src": "153:38:1",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "expression": {
+                          "argumentTypes": null,
+                          "id": 11,
+                          "name": "msg",
+                          "nodeType": "Identifier",
+                          "overloadedDeclarations": [],
+                          "referencedDeclaration": 269,
+                          "src": "174:3:1",
+                          "typeDescriptions": {
+                            "typeIdentifier": "t_magic_message",
+                            "typeString": "msg"
+                          }
+                        },
+                        "id": 12,
+                        "isConstant": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "memberName": "sender",
+                        "nodeType": "MemberAccess",
+                        "referencedDeclaration": null,
+                        "src": "174:10:1",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address_payable",
+                          "typeString": "address payable"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address_payable",
+                          "typeString": "address payable"
+                        }
+                      ],
+                      "id": 10,
+                      "name": "selfdestruct",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 277,
+                      "src": "161:12:1",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_selfdestruct_nonpayable$_t_address_payable_$returns$__$",
+                        "typeString": "function (address payable)"
+                      }
+                    },
+                    "id": 13,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "161:24:1",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 14,
+                  "nodeType": "ExpressionStatement",
+                  "src": "161:24:1"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 16,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [
+              {
+                "arguments": null,
+                "id": 8,
+                "modifierName": {
+                  "argumentTypes": null,
+                  "id": 7,
+                  "name": "onlyOwner",
+                  "nodeType": "Identifier",
+                  "overloadedDeclarations": [],
+                  "referencedDeclaration": 218,
+                  "src": "143:9:1",
+                  "typeDescriptions": {
+                    "typeIdentifier": "t_modifier$__$",
+                    "typeString": "modifier ()"
+                  }
+                },
+                "nodeType": "ModifierInvocation",
+                "src": "143:9:1"
+              }
+            ],
+            "name": "Destroy",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 6,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "133:2:1"
+            },
+            "returnParameters": {
+              "id": 9,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "153:0:1"
+            },
+            "scope": 17,
+            "src": "117:74:1",
+            "stateMutability": "nonpayable",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 18,
+        "src": "80:113:1"
+      }
+    ],
+    "src": "32:162:1"
+  },
+  "legacyAST": {
+    "attributes": {
+      "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/Destroyable.sol",
+      "exportedSymbols": {
+        "Destroyable": [
+          17
+        ]
+      }
+    },
+    "children": [
+      {
+        "attributes": {
+          "literals": [
+            "solidity",
+            "0.5",
+            ".16"
+          ]
+        },
+        "id": 2,
+        "name": "PragmaDirective",
+        "src": "32:23:1"
+      },
+      {
+        "attributes": {
+          "SourceUnit": 229,
+          "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/ownable.sol",
+          "file": "./ownable.sol",
+          "scope": 18,
+          "symbolAliases": [
+            null
+          ],
+          "unitAlias": ""
+        },
+        "id": 3,
+        "name": "ImportDirective",
+        "src": "56:23:1"
+      },
+      {
+        "attributes": {
+          "contractDependencies": [
+            228
+          ],
+          "contractKind": "contract",
+          "documentation": null,
+          "fullyImplemented": true,
+          "linearizedBaseContracts": [
+            17,
+            228
+          ],
+          "name": "Destroyable",
+          "scope": 18
+        },
+        "children": [
+          {
+            "attributes": {
+              "arguments": null
+            },
+            "children": [
+              {
+                "attributes": {
+                  "contractScope": null,
+                  "name": "ownable",
+                  "referencedDeclaration": 228,
+                  "type": "contract ownable"
+                },
+                "id": 4,
+                "name": "UserDefinedTypeName",
+                "src": "104:7:1"
+              }
+            ],
+            "id": 5,
+            "name": "InheritanceSpecifier",
+            "src": "104:7:1"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "name": "Destroy",
+              "scope": 17,
+              "stateMutability": "nonpayable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 6,
+                "name": "ParameterList",
+                "src": "133:2:1"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 9,
+                "name": "ParameterList",
+                "src": "153:0:1"
+              },
+              {
+                "attributes": {
+                  "arguments": null
+                },
+                "children": [
+                  {
+                    "attributes": {
+                      "argumentTypes": null,
+                      "overloadedDeclarations": [
+                        null
+                      ],
+                      "referencedDeclaration": 218,
+                      "type": "modifier ()",
+                      "value": "onlyOwner"
+                    },
+                    "id": 7,
+                    "name": "Identifier",
+                    "src": "143:9:1"
+                  }
+                ],
+                "id": 8,
+                "name": "ModifierInvocation",
+                "src": "143:9:1"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "isStructConstructorCall": false,
+                          "lValueRequested": false,
+                          "names": [
+                            null
+                          ],
+                          "type": "tuple()",
+                          "type_conversion": false
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_address_payable",
+                                  "typeString": "address payable"
+                                }
+                              ],
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 277,
+                              "type": "function (address payable)",
+                              "value": "selfdestruct"
+                            },
+                            "id": 10,
+                            "name": "Identifier",
+                            "src": "161:12:1"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isLValue": false,
+                              "isPure": false,
+                              "lValueRequested": false,
+                              "member_name": "sender",
+                              "referencedDeclaration": null,
+                              "type": "address payable"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "overloadedDeclarations": [
+                                    null
+                                  ],
+                                  "referencedDeclaration": 269,
+                                  "type": "msg",
+                                  "value": "msg"
+                                },
+                                "id": 11,
+                                "name": "Identifier",
+                                "src": "174:3:1"
+                              }
+                            ],
+                            "id": 12,
+                            "name": "MemberAccess",
+                            "src": "174:10:1"
+                          }
+                        ],
+                        "id": 13,
+                        "name": "FunctionCall",
+                        "src": "161:24:1"
+                      }
+                    ],
+                    "id": 14,
+                    "name": "ExpressionStatement",
+                    "src": "161:24:1"
+                  }
+                ],
+                "id": 15,
+                "name": "Block",
+                "src": "153:38:1"
+              }
+            ],
+            "id": 16,
+            "name": "FunctionDefinition",
+            "src": "117:74:1"
+          }
+        ],
+        "id": 17,
+        "name": "ContractDefinition",
+        "src": "80:113:1"
+      }
+    ],
+    "id": 18,
+    "name": "SourceUnit",
+    "src": "32:162:1"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.16+commit.9c3226ce.Emscripten.clang"
+  },
+  "networks": {
+    "5777": {
+      "events": {},
+      "links": {},
+      "address": "0xB224658d7c76C8176Cda29303D60fFb4929183B0",
+      "transactionHash": "0x45220a583e5301ba9c4294023a48b20876346d7e97c1df96ea3cb81b3029bf7d"
+    }
+  },
+  "schemaVersion": "3.3.4",
+  "updatedAt": "2023-06-09T04:28:57.861Z",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}

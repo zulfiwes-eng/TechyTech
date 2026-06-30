@@ -1,0 +1,488 @@
+{
+  "contractName": "StartStopUpdateExample",
+  "abi": [
+    {
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "fallback"
+    },
+    {
+      "constant": false,
+      "inputs": [],
+      "name": "destroySmartContract",
+      "outputs": [],
+      "payable": true,
+      "stateMutability": "payable",
+      "type": "function"
+    }
+  ],
+  "metadata": "{\"compiler\":{\"version\":\"0.5.16+commit.9c3226ce\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"fallback\"},{\"constant\":false,\"inputs\":[],\"name\":\"destroySmartContract\",\"outputs\":[],\"payable\":true,\"stateMutability\":\"payable\",\"type\":\"function\"}],\"devdoc\":{\"methods\":{}},\"userdoc\":{\"methods\":{}}},\"settings\":{\"compilationTarget\":{\"/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/startstopupdateExample.sol\":\"StartStopUpdateExample\"},\"evmVersion\":\"istanbul\",\"libraries\":{},\"optimizer\":{\"enabled\":false,\"runs\":200},\"remappings\":[]},\"sources\":{\"/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/startstopupdateExample.sol\":{\"keccak256\":\"0x929cd04b66dc9d617983aa22ae415030182924d5ac491c623bd59ba38ea02b55\",\"urls\":[\"bzz-raw://d042435493ebd2522e48de96d366229d1869bab1bd50c91f7ec13f3a425dbc24\",\"dweb:/ipfs/Qmb15F9PNvoNeXzvAtWsHs8UuZU5F7VJgXHfS9Jn1SSayk\"]}},\"version\":1}",
+  "bytecode": "0x6080604052348015600f57600080fd5b50607480601d6000396000f3fe608060405260043610601c5760003560e01c80638547472814601e575b005b60246026565b005b3373ffffffffffffffffffffffffffffffffffffffff16fffea265627a7a723158206356d26d43d922e0d3e759368880c2a611866d2ce4dd7dbed2b5ad09ce67064f64736f6c63430005100032",
+  "deployedBytecode": "0x608060405260043610601c5760003560e01c80638547472814601e575b005b60246026565b005b3373ffffffffffffffffffffffffffffffffffffffff16fffea265627a7a723158206356d26d43d922e0d3e759368880c2a611866d2ce4dd7dbed2b5ad09ce67064f64736f6c63430005100032",
+  "sourceMap": "57:167:36:-;;;;8:9:-1;5:2;;;30:1;27;20:12;5:2;57:167:36;;;;;;;",
+  "deployedSourceMap": "57:167:36:-;;;;;;;;;;;;;;;;;;;132:90;;;:::i;:::-;;;203:10;189:26;;",
+  "source": "//SPDX-License-Identifier: MIT\npragma solidity ^0.5.16;\n\ncontract StartStopUpdateExample {\n\n    function() external payable {}\n\n    function destroySmartContract() payable public {\n        selfdestruct((msg.sender));\n    }\n}\n",
+  "sourcePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/startstopupdateExample.sol",
+  "ast": {
+    "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/startstopupdateExample.sol",
+    "exportedSymbols": {
+      "StartStopUpdateExample": [
+        1152
+      ]
+    },
+    "id": 1153,
+    "nodeType": "SourceUnit",
+    "nodes": [
+      {
+        "id": 1137,
+        "literals": [
+          "solidity",
+          "^",
+          "0.5",
+          ".16"
+        ],
+        "nodeType": "PragmaDirective",
+        "src": "31:24:36"
+      },
+      {
+        "baseContracts": [],
+        "contractDependencies": [],
+        "contractKind": "contract",
+        "documentation": null,
+        "fullyImplemented": true,
+        "id": 1152,
+        "linearizedBaseContracts": [
+          1152
+        ],
+        "name": "StartStopUpdateExample",
+        "nodeType": "ContractDefinition",
+        "nodes": [
+          {
+            "body": {
+              "id": 1140,
+              "nodeType": "Block",
+              "src": "124:2:36",
+              "statements": []
+            },
+            "documentation": null,
+            "id": 1141,
+            "implemented": true,
+            "kind": "fallback",
+            "modifiers": [],
+            "name": "",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 1138,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "104:2:36"
+            },
+            "returnParameters": {
+              "id": 1139,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "124:0:36"
+            },
+            "scope": 1152,
+            "src": "96:30:36",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "external"
+          },
+          {
+            "body": {
+              "id": 1150,
+              "nodeType": "Block",
+              "src": "179:43:36",
+              "statements": [
+                {
+                  "expression": {
+                    "argumentTypes": null,
+                    "arguments": [
+                      {
+                        "argumentTypes": null,
+                        "components": [
+                          {
+                            "argumentTypes": null,
+                            "expression": {
+                              "argumentTypes": null,
+                              "id": 1145,
+                              "name": "msg",
+                              "nodeType": "Identifier",
+                              "overloadedDeclarations": [],
+                              "referencedDeclaration": 1167,
+                              "src": "203:3:36",
+                              "typeDescriptions": {
+                                "typeIdentifier": "t_magic_message",
+                                "typeString": "msg"
+                              }
+                            },
+                            "id": 1146,
+                            "isConstant": false,
+                            "isLValue": false,
+                            "isPure": false,
+                            "lValueRequested": false,
+                            "memberName": "sender",
+                            "nodeType": "MemberAccess",
+                            "referencedDeclaration": null,
+                            "src": "203:10:36",
+                            "typeDescriptions": {
+                              "typeIdentifier": "t_address_payable",
+                              "typeString": "address payable"
+                            }
+                          }
+                        ],
+                        "id": 1147,
+                        "isConstant": false,
+                        "isInlineArray": false,
+                        "isLValue": false,
+                        "isPure": false,
+                        "lValueRequested": false,
+                        "nodeType": "TupleExpression",
+                        "src": "202:12:36",
+                        "typeDescriptions": {
+                          "typeIdentifier": "t_address_payable",
+                          "typeString": "address payable"
+                        }
+                      }
+                    ],
+                    "expression": {
+                      "argumentTypes": [
+                        {
+                          "typeIdentifier": "t_address_payable",
+                          "typeString": "address payable"
+                        }
+                      ],
+                      "id": 1144,
+                      "name": "selfdestruct",
+                      "nodeType": "Identifier",
+                      "overloadedDeclarations": [],
+                      "referencedDeclaration": 1175,
+                      "src": "189:12:36",
+                      "typeDescriptions": {
+                        "typeIdentifier": "t_function_selfdestruct_nonpayable$_t_address_payable_$returns$__$",
+                        "typeString": "function (address payable)"
+                      }
+                    },
+                    "id": 1148,
+                    "isConstant": false,
+                    "isLValue": false,
+                    "isPure": false,
+                    "kind": "functionCall",
+                    "lValueRequested": false,
+                    "names": [],
+                    "nodeType": "FunctionCall",
+                    "src": "189:26:36",
+                    "typeDescriptions": {
+                      "typeIdentifier": "t_tuple$__$",
+                      "typeString": "tuple()"
+                    }
+                  },
+                  "id": 1149,
+                  "nodeType": "ExpressionStatement",
+                  "src": "189:26:36"
+                }
+              ]
+            },
+            "documentation": null,
+            "id": 1151,
+            "implemented": true,
+            "kind": "function",
+            "modifiers": [],
+            "name": "destroySmartContract",
+            "nodeType": "FunctionDefinition",
+            "parameters": {
+              "id": 1142,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "161:2:36"
+            },
+            "returnParameters": {
+              "id": 1143,
+              "nodeType": "ParameterList",
+              "parameters": [],
+              "src": "179:0:36"
+            },
+            "scope": 1152,
+            "src": "132:90:36",
+            "stateMutability": "payable",
+            "superFunction": null,
+            "visibility": "public"
+          }
+        ],
+        "scope": 1153,
+        "src": "57:167:36"
+      }
+    ],
+    "src": "31:194:36"
+  },
+  "legacyAST": {
+    "attributes": {
+      "absolutePath": "/home/zulfi/Truffle_programs/txorigin_assertion_TechyTech_tool/contracts/startstopupdateExample.sol",
+      "exportedSymbols": {
+        "StartStopUpdateExample": [
+          1152
+        ]
+      }
+    },
+    "children": [
+      {
+        "attributes": {
+          "literals": [
+            "solidity",
+            "^",
+            "0.5",
+            ".16"
+          ]
+        },
+        "id": 1137,
+        "name": "PragmaDirective",
+        "src": "31:24:36"
+      },
+      {
+        "attributes": {
+          "baseContracts": [
+            null
+          ],
+          "contractDependencies": [
+            null
+          ],
+          "contractKind": "contract",
+          "documentation": null,
+          "fullyImplemented": true,
+          "linearizedBaseContracts": [
+            1152
+          ],
+          "name": "StartStopUpdateExample",
+          "scope": 1153
+        },
+        "children": [
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "fallback",
+              "modifiers": [
+                null
+              ],
+              "name": "",
+              "scope": 1152,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "external"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1138,
+                "name": "ParameterList",
+                "src": "104:2:36"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1139,
+                "name": "ParameterList",
+                "src": "124:0:36"
+              },
+              {
+                "attributes": {
+                  "statements": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1140,
+                "name": "Block",
+                "src": "124:2:36"
+              }
+            ],
+            "id": 1141,
+            "name": "FunctionDefinition",
+            "src": "96:30:36"
+          },
+          {
+            "attributes": {
+              "documentation": null,
+              "implemented": true,
+              "isConstructor": false,
+              "kind": "function",
+              "modifiers": [
+                null
+              ],
+              "name": "destroySmartContract",
+              "scope": 1152,
+              "stateMutability": "payable",
+              "superFunction": null,
+              "visibility": "public"
+            },
+            "children": [
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1142,
+                "name": "ParameterList",
+                "src": "161:2:36"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1143,
+                "name": "ParameterList",
+                "src": "179:0:36"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "attributes": {
+                          "argumentTypes": null,
+                          "isConstant": false,
+                          "isLValue": false,
+                          "isPure": false,
+                          "isStructConstructorCall": false,
+                          "lValueRequested": false,
+                          "names": [
+                            null
+                          ],
+                          "type": "tuple()",
+                          "type_conversion": false
+                        },
+                        "children": [
+                          {
+                            "attributes": {
+                              "argumentTypes": [
+                                {
+                                  "typeIdentifier": "t_address_payable",
+                                  "typeString": "address payable"
+                                }
+                              ],
+                              "overloadedDeclarations": [
+                                null
+                              ],
+                              "referencedDeclaration": 1175,
+                              "type": "function (address payable)",
+                              "value": "selfdestruct"
+                            },
+                            "id": 1144,
+                            "name": "Identifier",
+                            "src": "189:12:36"
+                          },
+                          {
+                            "attributes": {
+                              "argumentTypes": null,
+                              "isConstant": false,
+                              "isInlineArray": false,
+                              "isLValue": false,
+                              "isPure": false,
+                              "lValueRequested": false,
+                              "type": "address payable"
+                            },
+                            "children": [
+                              {
+                                "attributes": {
+                                  "argumentTypes": null,
+                                  "isConstant": false,
+                                  "isLValue": false,
+                                  "isPure": false,
+                                  "lValueRequested": false,
+                                  "member_name": "sender",
+                                  "referencedDeclaration": null,
+                                  "type": "address payable"
+                                },
+                                "children": [
+                                  {
+                                    "attributes": {
+                                      "argumentTypes": null,
+                                      "overloadedDeclarations": [
+                                        null
+                                      ],
+                                      "referencedDeclaration": 1167,
+                                      "type": "msg",
+                                      "value": "msg"
+                                    },
+                                    "id": 1145,
+                                    "name": "Identifier",
+                                    "src": "203:3:36"
+                                  }
+                                ],
+                                "id": 1146,
+                                "name": "MemberAccess",
+                                "src": "203:10:36"
+                              }
+                            ],
+                            "id": 1147,
+                            "name": "TupleExpression",
+                            "src": "202:12:36"
+                          }
+                        ],
+                        "id": 1148,
+                        "name": "FunctionCall",
+                        "src": "189:26:36"
+                      }
+                    ],
+                    "id": 1149,
+                    "name": "ExpressionStatement",
+                    "src": "189:26:36"
+                  }
+                ],
+                "id": 1150,
+                "name": "Block",
+                "src": "179:43:36"
+              }
+            ],
+            "id": 1151,
+            "name": "FunctionDefinition",
+            "src": "132:90:36"
+          }
+        ],
+        "id": 1152,
+        "name": "ContractDefinition",
+        "src": "57:167:36"
+      }
+    ],
+    "id": 1153,
+    "name": "SourceUnit",
+    "src": "31:194:36"
+  },
+  "compiler": {
+    "name": "solc",
+    "version": "0.5.16+commit.9c3226ce.Emscripten.clang"
+  },
+  "networks": {
+    "5777": {
+      "events": {},
+      "links": {},
+      "address": "0x55B7501299107FA4a184949F0592A38985AE94a7",
+      "transactionHash": "0xb9ce7d5ea8856ccf65b8d4e34e744534e2d6935aa448733a802c24ca7018770f"
+    }
+  },
+  "schemaVersion": "3.3.4",
+  "updatedAt": "2023-02-07T05:48:47.698Z",
+  "networkType": "ethereum",
+  "devdoc": {
+    "methods": {}
+  },
+  "userdoc": {
+    "methods": {}
+  }
+}
